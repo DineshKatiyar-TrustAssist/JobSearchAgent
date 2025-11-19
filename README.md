@@ -127,9 +127,3 @@ CSV columns: `keyword`, `title`, `link`, `snippet`.
 
 This repository does not include a license file. Add a LICENSE if you intend to open-source the project. Contributions: open an issue or PR describing the change.
 
----
-
-If you'd like, I can also:
-- generate a pinned `requirements.txt` from the environment,
-- add a minimal `.env.example`, or
-- add small tests for `scrape_google_serp` and `to_csv_download`.
